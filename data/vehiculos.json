@@ -1,0 +1,26 @@
+[
+    {
+        "placa": "ABC123",
+        "marca": "Toyota",
+        "modelo": "Corolla",
+        "anio": 2018,
+        "precio": 12000.0,
+        "vendido": false
+    },
+    {
+        "placa": "BCD234",
+        "marca": "Honda",
+        "modelo": "Civic",
+        "anio": 2019,
+        "precio": 14000.0,
+        "vendido": false
+    },
+    {
+        "placa": "CDE345",
+        "marca": "Nissan",
+        "modelo": "Sentra",
+        "anio": 2017,
+        "precio": 9000.0,
+        "vendido": false
+    }
+]
